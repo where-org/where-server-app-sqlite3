@@ -1,0 +1,17 @@
+{
+  "name": "@where-org/where-server-app-sqlite3",
+  "version": "2.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "masafumi sasahara <masafumi@sashara.io> (https://github.com/masafumi-sasahara/)",
+  "homepage": "https://where-org.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/where-org/where-server-app-sqlite3.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
