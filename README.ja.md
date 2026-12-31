@@ -75,7 +75,7 @@ scope はテーブル名です。テーブルは先に作っておきます。
 
 ## Legacy
 
-`@where-org/where-server-app-sqlite3/legacy` は、`sqlite3` パッケージを使う以前の実装です。
+`@where-org/where-server-app-sqlite3/legacy` は、以前の実装です。
 
 ```yaml
 [APP_NAME]:
