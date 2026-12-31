@@ -14,8 +14,6 @@
   <a href="https://github.com/where-org/where-server-app-sqlite3/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/@where-org/where-server-app-sqlite3?labelColor=222&color=fff" alt="License"></a>
 </p>
 
-Node.js に組み込みの `node:sqlite` を使います。
-
 ## インストール
 ```sh
 npm i @where-org/where-server-app-sqlite3

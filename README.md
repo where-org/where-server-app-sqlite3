@@ -5,12 +5,14 @@
 <h1 align="center">where-server-app-sqlite3</h1>
 
 <p align="center">
+  <i>where-server-app-module. Provides access to SQLite</i>
+</p>
+
+<p align="center">
   <a href="https://www.npmjs.com/package/@where-org/where-server-app-sqlite3"><img src="https://img.shields.io/npm/v/@where-org/where-server-app-sqlite3?labelColor=222&color=fff" alt="npm"></a>
   <a href="https://www.npmjs.com/package/@where-org/where-server-app-sqlite3"><img src="https://img.shields.io/node/v/@where-org/where-server-app-sqlite3?labelColor=222&color=fff" alt="Node.js"></a>
   <a href="https://github.com/where-org/where-server-app-sqlite3/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/@where-org/where-server-app-sqlite3?labelColor=222&color=fff" alt="License"></a>
 </p>
-
-where-server-app-module. Provides access to SQLite.
 
 ## Installation
 ```sh
