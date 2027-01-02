@@ -76,6 +76,11 @@ Date values are written in the local time of the Node.js process, without a time
 ## Legacy
 
 `@where-org/where-server-app-sqlite3/legacy` is the previous implementation.
+To use it, install `sqlite3` as well.
+
+```sh
+npm i sqlite3
+```
 
 ```yaml
 [APP_NAME]:

@@ -1,6 +1,6 @@
 {
   "name": "@where-org/where-server-app-sqlite3",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "where-server-app-module. Provides access to SQLite",
   "license": "MIT",
   "author": "masafumi sasahara <masafumi@sasahara.io> (https://github.com/masafumi-sasahara/)",
@@ -28,9 +28,12 @@
     "node": ">=22.13"
   },
   "peerDependencies": {
-    "@where-org/where-server": ">=2.1.0"
-  },
-  "dependencies": {
+    "@where-org/where-server": ">=2.1.0",
     "sqlite3": "^6.0.1"
+  },
+  "peerDependenciesMeta": {
+    "sqlite3": {
+      "optional": true
+    }
   }
 }

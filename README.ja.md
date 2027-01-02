@@ -76,6 +76,11 @@ scope はテーブル名です。テーブルは先に作っておきます。
 ## Legacy
 
 `@where-org/where-server-app-sqlite3/legacy` は、以前の実装です。
+使うときは、`sqlite3` も入れます。
+
+```sh
+npm i sqlite3
+```
 
 ```yaml
 [APP_NAME]:
